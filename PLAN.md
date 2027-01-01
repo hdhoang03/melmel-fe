@@ -11,7 +11,7 @@ Một trang web nhỏ dành cho một người. Mở phong bì để xem truyệ
 
 ## Nội dung thư
 
-Mèo xưng “tui”, gọi người đọc là “bà”. Thư năm mới ký tên Mèo chỉ hiện khi tới khung thứ ba và ẩn khi đọc lại đề. Nội dung nằm trong src/letter.js.
+Mèo xưng “tui”, gọi người đọc là “bà”. Khung thứ ba hiện lần lượt ba lời nhắn kèm ảnh mèo mướp, mèo tam thể và mèo trắng. Khi đọc lại đề, ẩn cả ba lời nhắn. Nội dung nằm trong src/letter.js.
 
 Truyện ảnh gồm đề bài, bài làm của mèo và đáp án. Không cần nhập câu trả lời.
 
@@ -22,4 +22,5 @@ Không chúc trước, dự đoán kết quả hay hẹn ngày nhập học. Kh�
 - React + Vite + Tailwind CSS, chạy bằng npm run dev. Tách Envelope.jsx, Letter.jsx và nội dung thư trong letter.js.
 - Be Vietnam Pro, chữ nâu trên giấy kem, điểm xanh Milo. Ưu tiên đọc dễ trên điện thoại.
 - Kiểm tra mở thư bằng chạm, chuột và bàn phím. Khi bật giảm chuyển động, hiện thư ngay.
+
 

@@ -26,5 +26,6 @@ body {
   .story-page { animation: turn .3s ease-out; }
   @keyframes turn { from { opacity: .3; transform: perspective(550px) rotateY(-32deg); } }
   .sheet { animation: open-letter .45s ease-out; }
+  .sheet.wish { animation-delay: var(--delay); animation-fill-mode: backwards; }
   @keyframes open-letter { from {transform:translateY(36px);opacity:0} }
 }
