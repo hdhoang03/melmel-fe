@@ -15,8 +15,8 @@ export function FloatingStickers() {
     {Array.from({ length: 23 }, (_, i) => (
       <span key={'bubble-' + i} className="bubble" style={{
         [i % 2 ? 'left' : 'right']: (1 + i * 5 % 9) + '%',
-        animationDelay: (180 + i * 7800) + 'ms',
-        animationDuration: (184100 + (i % 3) * 400) + 'ms',
+        animationDelay: (180 + i * 340) + 'ms',
+        animationDuration: (6800 + (i % 5) * 450) + 'ms',
         fontSize: (12 + i * 7 % 12) + 'px',
         '--drift': i % 2 ? '10px' : '-10px'
       }} />

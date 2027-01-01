@@ -89,7 +89,8 @@
     background: radial-gradient(circle at 30% 23%, white 7%, transparent 10%),
       linear-gradient(145deg, #a8e8ff99, transparent 48%, #ffb9e499);
     box-shadow: inset 0 0 4px white, 0 1px 4px #81bde455;
-    animation-duration: 3.6s;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
   }
   @keyframes float-up {
     0% { opacity: 0; transform: scale(.5); }
