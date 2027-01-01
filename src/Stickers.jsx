@@ -7,16 +7,16 @@ import tongue from '../assets/mlen_cat.jpg'
 import bunny from '../assets/nam.jpg'
 import './stickers.css'
 
-const parade = ['♥', '', {src: kitty}, '✦', '', {src: bow}, '♡', '♥', '', {src: tongue}, '✿', '',
-  {src: bunny}, '♡', '✦', '', '♥', '✿', {src: kitty}, '', '♡', {src: hearts}, '', '♥']
+const parade = ['♥', '', { src: kitty }, '✦', '', { src: bow }, '♡', '♥', '', { src: tongue }, '✿', '',
+  { src: bunny }, '♡', '✦', '', '♥', '✿', { src: kitty }, '', '♡', { src: hearts }, '', '♥']
 
 export function FloatingStickers() {
   return <div className="floating-hearts" aria-hidden="true">
-    {Array.from({length: 23}, (_, i) => (
+    {Array.from({ length: 23 }, (_, i) => (
       <span key={'bubble-' + i} className="bubble" style={{
         [i % 2 ? 'left' : 'right']: (1 + i * 5 % 9) + '%',
-        animationDelay: (180 + i * 470) + 'ms',
-        animationDuration: (4100 + i % 3 * 400) + 'ms',
+        animationDelay: (180 + i * 7800) + 'ms',
+        animationDuration: (184100 + (i % 3) * 400) + 'ms',
         fontSize: (12 + i * 7 % 12) + 'px',
         '--drift': i % 2 ? '10px' : '-10px'
       }} />
@@ -32,7 +32,7 @@ export function FloatingStickers() {
   </div>
 }
 
-export function Stickers({opened = false}) {
+export function Stickers({ opened = false }) {
   return <span aria-hidden="true" className={opened ? 'inside' : 'outside'}>
     <span className="decal left-decal"><img src={opened ? hearts : kitty} alt="" /></span>
     <span className="decal right-decal"><img src={opened ? bow : hello} alt="" /></span>
@@ -41,8 +41,8 @@ export function Stickers({opened = false}) {
 
 export function Sparkles() {
   return <div className="sparkles" aria-hidden="true">
-    {Array.from({length: 16}, (_, i) =>
-      <span key={i} style={{'--angle': i * 22.5 + 'deg', '--delay': i % 3 * 75 + 'ms'}}>
+    {Array.from({ length: 16 }, (_, i) =>
+      <span key={i} style={{ '--angle': i * 22.5 + 'deg', '--delay': i % 3 * 75 + 'ms' }}>
         {i % 2 ? '♥' : '✦'}
       </span>)}
   </div>
