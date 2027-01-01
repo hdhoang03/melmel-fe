@@ -12,6 +12,15 @@ const parade = ['♥', '', {src: kitty}, '✦', '', {src: bow}, '♡', '♥', ''
 
 export function FloatingStickers() {
   return <div className="floating-hearts" aria-hidden="true">
+    {Array.from({length: 23}, (_, i) => (
+      <span key={'bubble-' + i} className="bubble" style={{
+        [i % 2 ? 'left' : 'right']: (1 + i * 5 % 9) + '%',
+        animationDelay: (180 + i * 470) + 'ms',
+        animationDuration: (4100 + i % 3 * 400) + 'ms',
+        fontSize: (12 + i * 7 % 12) + 'px',
+        '--drift': i % 2 ? '10px' : '-10px'
+      }} />
+    ))}
     {parade.map((item, i) => (
       <span key={i} className={item.src ? 'portrait' : item ? 'symbol' : 'bubble'} style={{
         [i % 2 ? 'right' : 'left']: item.src ? '1%' : (1 + i * 7 % 11) + '%',
