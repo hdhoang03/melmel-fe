@@ -1,0 +1,30 @@
+@import "tailwindcss";
+body {
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+  color: #543729;
+  background-color: #fff5e9;
+  background-image: linear-gradient(#ed998c20 50%,transparent 50%),linear-gradient(90deg,#ed998c20 50%,transparent 50%);
+  background-size: 44px 44px;
+}
+.sheet {
+  background: #fffbee;
+  box-shadow: 0 12px 36px #87482624, inset 0 0 0 1px #dabf9a;
+}
+.photo::before {
+  z-index: 1;
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  width: 42%;
+  height: 28px;
+  top: -13px;
+  left: 29%;
+  transform: rotate(7deg);
+  background: repeating-linear-gradient(45deg,#ffbcabba 0 6px,#ffddc9cf 6px 12px);
+}
+@media (prefers-reduced-motion:no-preference) {
+  .story-page { animation: turn .3s ease-out; }
+  @keyframes turn { from { opacity: .3; transform: perspective(550px) rotateY(-32deg); } }
+  .sheet { animation: open-letter .45s ease-out; }
+  @keyframes open-letter { from {transform:translateY(36px);opacity:0} }
+}
